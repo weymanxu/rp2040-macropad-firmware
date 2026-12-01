@@ -1,5 +1,7 @@
 # RP2040 Macropad Firmware
 
+<img width="3024" height="1946" alt="Macropad" src="https://github.com/user-attachments/assets/2659f380-fabc-49af-8d06-3527c8d5b9c8" />
+
 Custom C++ firmware for my 6-key macropad, built on the Raspberry Pi Pico SDK and
 TinyUSB. It replaces QMK.
 
@@ -28,6 +30,8 @@ the moment the USB report is sent. It doesn't include the computer's 1 ms USB po
 or the OS.
 
 ## Hardware
+
+<img width="1365" height="897" alt="KiCad_render" src="https://github.com/user-attachments/assets/bd2e1189-7693-457a-9513-6c5fa04003b8" />
 
 - Raspberry Pi Pico (RP2040) on a custom 2-layer PCB designed in KiCad
 - 6 switches in a 2×3 matrix, 1N4148 diode per key, diodes facing the columns (ROW2COL)
