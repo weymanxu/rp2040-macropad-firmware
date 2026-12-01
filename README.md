@@ -35,6 +35,7 @@ or the OS.
 
 - Raspberry Pi Pico (RP2040) on a custom 2-layer PCB designed in KiCad
 - 6 switches in a 2×3 matrix, 1N4148 diode per key, diodes facing the columns (ROW2COL)
+- KiCad schematic and PCB files are in [`hardware/`](hardware/)
 
 | Signal | GPIO |
 |--------|------|
