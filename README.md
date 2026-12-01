@@ -51,6 +51,7 @@ moved to this firmware.
 ## What's in here
 
 ```
+hardware/             KiCad schematic, PCB and project files
 src/
   config.hpp          board settings: pins, diode direction, default keymap
   main.cpp            main loop: scan → debounce → USB report → console
